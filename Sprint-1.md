@@ -30,7 +30,7 @@ Stories to be completed:
 
 6) Story (FR.1e) Create homepage - ""
 
-7) Story (NFR2) Device display compatibility - ""
+7) Story (NFR.2) Device display compatibility - ""
 
 Story Breakdown
 ....
