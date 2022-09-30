@@ -20,16 +20,20 @@ Scrum events were performed:
 Stories to be completed
 Story #1
 
-Story #1
+Story #2
 
-Story #1
+Story #3
 
-Story #1
+Story #4
 
-Story #1
+Story #5
 
-Story #1
+Story #6
 
-Story #1
+Story #7
+
+Story Breakdown
+....
+Team member | Task | Estimated hours | Actual hours
 
 
