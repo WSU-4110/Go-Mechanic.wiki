@@ -17,20 +17,20 @@ Scrum events were performed:
 ...
 ...
 
-Stories to be completed
-Story #1
+Stories to be completed:
+1) Story (FR.1) Create browser login page - ""
 
-Story #2
+2) Story (FR.14) Create customer vehicle profile - "" 
 
-Story #3
+3) Story (FR.13) Create contractor community profiles - ""
 
-Story #4
+4) Story (FR.12) Authentic traffic widget for developers - ""
 
-Story #5
+5) Story (FR.2) Enable Two-way authentication - ""
 
-Story #6
+6) Story (FR.1e) Create homepage - ""
 
-Story #7
+7) Story (NFR2) Device display compatibility - ""
 
 Story Breakdown
 ....
