@@ -33,6 +33,23 @@ Stories to be completed:
 7) Story (NFR.2) Device display compatibility - ""
 
 Story Breakdown
+------------------------
+Story (FR.1e) (Anthony) Create Homepage - (Essentially the master file, basic project template, and upload it to the repository).
+
+*Task 1 
+Create an Angular Project and create organized file pathways within the project.
+
+*Task 2 
+Create beginning possible pages (with room for more) and assign them routes using Angular's framework.
+
+*Task 3
+Finish routing pages together by implementing a navigation bar using Bulma and assigning the routes to their respective buttons.
+
+*Task 4
+Use Bulma's CSS API to stylize the navigation bar (subject to change) and upload to the repository for the team to continue working on for Sprint 1.
+
+-----------------------
+
 ....
 Team member | Task | Estimated hours | Actual hours
 
