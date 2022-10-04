@@ -20,9 +20,11 @@ Scrum events were performed:
 Stories to be completed:
 1) Story (FR.1) Create browser login page - Jim
 
-2) Story (FR.14) Create customer vehicle profile - "" 
+2) Story (FR.14) Create customer vehicle profile - "Joseph" 
 
 3) Story (FR.13) Create contractor community profiles - ""
+
+- Story (FR.13e) Create customer community profiles - ""
 
 4) Story (FR.12) Authentic traffic for developers - Joseph
 
