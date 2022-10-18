@@ -22,9 +22,9 @@ Stories to be completed:
 
 2) Story (FR.14) Create customer vehicle profile - "Joseph" 
 
-3) Story (FR.13) Create contractor community profiles - ""
+3) Story (FR.13) Create contractor community profiles - Anthony
 
-- Story (FR.13e) Create customer community profiles - ""
+- Story (FR.13e) Create customer community profiles - Anthony
 
 4) Story (FR.12) Authentic traffic for developers - Joseph
 
