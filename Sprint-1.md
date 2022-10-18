@@ -24,7 +24,7 @@ Stories to be completed:
 
 3) Story (FR.13) Create contractor community profiles - Anthony
 
-4) Story (FR.16) Create customer community profiles - Anthony
+4) Story (FR.13e) Create customer community profiles - Anthony
 
 4) Story (FR.12) Authentic traffic for developers - Joseph
 
