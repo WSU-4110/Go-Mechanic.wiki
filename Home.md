@@ -9,8 +9,7 @@ Go Mechanic members:
 - Nahidul Kamran 
 
 Our Technology Stack
-
-    [Firebase](https://firebase.google.com/)
-    [Angular](https://angular.io/)
-    [Node.js](https://nodejs.org/)
-    [Bulma CSS](https://bulma.io/
+    Firebase
+    Angular
+    Node.js
+    Bulma CSS
