@@ -1,5 +1,9 @@
 # Scrum Meeting 3
-## Date: 10/6/22
+## Participants & Time
+Joseph, Kam, Anthony, Alex, Jim
+> Met after lab, for approx. 1.5 hours.
+## Summary
+* Features were discussed and development will begin after meeting.
 > Meet next week, after lab on the 10.13.22 via discord. Assignment 2 SRS Completed
 ## Project Start
 * Joseph - Work on user registration and database implementation.
