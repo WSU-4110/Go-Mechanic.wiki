@@ -7,11 +7,13 @@ Joseph Brooks
 * FR6. Search Mechanic
 * ... user registration
 * ... firebase NFR
+* BUG: input fields not displayed upon login/registration
 
 Anthony Quinteros
 * FR1e. Homepage
 * ...navbar
 * ...myaccount
+* BUG: Navigation bar
 
 Jim U
 * FR1. User Login
