@@ -1,4 +1,4 @@
-## 9/21/22
+## 9/24/22
 # Participants: 
 Joseph, Vlad, Anthony, Kam, Jim
 
