@@ -15,9 +15,7 @@
 # Documentation
 * [Documentation](https://github.com/WSU-4110/Go-Mechanic/wiki/Documentation)
 # Product Backlogs
-* [Sprint 1 log]()
-* [Sprint 2 log]()
-* [Sprint 3 log]()
+* [Backlog-incomplete]()
 # Sprint Planning
 * [Sprint 1 Plan](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-1)
 * [Sprint 2 Plan](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-2)
