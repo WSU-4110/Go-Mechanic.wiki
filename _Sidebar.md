@@ -22,8 +22,9 @@
 * [Sprint 3 Plan](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-3)
 # Collaboration 
 * [Collaboration](https://github.com/WSU-4110/Go-Mechanic/wiki/Collaboration)
-# Scrum Meetings
-* [9/24/22](https://github.com/WSU-4110/Go-Mechanic/wiki/9-24-22-Scrum-Meeting)
+# Scrum Meetings Dates & Progress
+* [Scrum #1](https://github.com/WSU-4110/Go-Mechanic/wiki/9-24-22-Scrum-Meeting)
+* [Scrum #2](https://github.com/WSU-4110/Go-Mechanic/wiki/9-29-22-Scrum-Meeting)
 # Sprint Retrospective
 * [Sprint 1](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-1-Retrospective)
 * [Sprint 2](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-2-Retrospective)
