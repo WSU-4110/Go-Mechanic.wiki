@@ -6,7 +6,7 @@ Joseph, Kam, Jim, Anthony, Vlad
 * The chat, and google maps features are fully implemented. Anthony is continuing development for account management.
 * Assignment 4 was submitted by members
 * Group members discussed next weeks presentation
-> Note: Online Scheduled meeting for 11/17/22.
+> Note: Online Scheduled meeting for 11/16/22.
 ## Project Updated
 * Joseph - Implemented 'username' field for registration page and display unique profile data, Implemented fetching and sending messages
 * Anthony - Implemented "save" button back-end for profile page. Implemented page for account management
