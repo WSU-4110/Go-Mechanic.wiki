@@ -8,7 +8,7 @@ Joseph, Kam, Jim, Anthony, Vlad
 * Group members discussed next weeks presentation
 > Note: Online Scheduled meeting for 11/16/22.
 ## Project Updated
-* Joseph - Implemented 'username' field for registration page and display unique profile data, Implemented fetching and sending messages
+* Joseph - Implemented functional chat service, 'username' field for registration page and display unique profile data.
 * Anthony - Implemented "save" button back-end for profile page. Implemented page for account management
 * Kam - Implemented google maps
 
