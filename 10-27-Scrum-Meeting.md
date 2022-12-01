@@ -9,8 +9,7 @@ Joseph, Kam, Jim, Anthony, Vlad
 ## Weeks work
 * Reflect on Sprint 1
 * Members will work on peer review due Oct 26
-* Members will think about desired story cards for Sprint 2
-* Practice for presentation 2 and merge latest code.
+* Members will work on desired story cards for Sprint 2
 
 
 
