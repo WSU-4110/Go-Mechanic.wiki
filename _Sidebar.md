@@ -32,6 +32,7 @@
 * [Scrum #7](https://github.com/WSU-4110/Go-Mechanic/wiki/11-3-22-Scrum-Meeting)
 * [Scrum #8](https://github.com/WSU-4110/Go-Mechanic/wiki/11-10-22-Scrum-Meeting)
 * [Scrum #9](https://github.com/WSU-4110/Go-Mechanic/wiki/11-16-22-Scrum-Meeting)
+* [Scrum #10](https://github.com/WSU-4110/Go-Mechanic/wiki/11-30-22-Scrum-Meeting)
 # Sprint Retrospective
 * [Sprint 1](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-1-Retrospective)
 * [Sprint 2](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-2-Retrospective)
