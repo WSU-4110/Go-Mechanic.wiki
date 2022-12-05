@@ -13,7 +13,7 @@
 | [FR1 - Browser Login](https://github.com/WSU-4110/Go-Mechanic/issues/1)  | 1  | Functional  | Closed  |
 | [FR2 - Email Verification](https://github.com/WSU-4110/Go-Mechanic/issues/2) | 3 | Functional | Closed |
 | [FR3 - Category Repair](https://github.com/WSU-4110/Go-Mechanic/issues/4)  | 2  | Functional | Open  |
-| [FR4 - Mechanic Manufacturer Preference](https://github.com/WSU-4110/Go-Mechanic/issues/5)  | 2  | Functional | Open  |
+| [FR4 - Mechanic by Manufacturer](https://github.com/WSU-4110/Go-Mechanic/issues/5)  | 2  | Functional | Open  |
 | [FR5 - Repair Master Library](https://github.com/WSU-4110/Go-Mechanic/issues/11)  | 4  | Functional | Open  |
 | [FR6 - Search Mechanic](https://github.com/WSU-4110/Go-Mechanic/issues/7)  | 4  | Functional | Closed  |
 | [FR7 - Sign out](https://github.com/WSU-4110/Go-Mechanic/issues/8)  | 1  | Functional | Closed  |
