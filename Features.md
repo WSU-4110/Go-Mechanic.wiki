@@ -5,7 +5,7 @@
 # Requirement Type
 | Requirement Type  | Total Count |
 | ------------- | ------------- |
-| Functional  | 19  |
+| Functional  | 18  |
 | Non-Functional  | 5  |
 # Feature Table
 | Feature Title  | Priority | Type | Status |
@@ -28,9 +28,9 @@
 | [FR16 - Customer Profile](https://github.com/WSU-4110/Go-Mechanic/issues/27)  | 4  | Functional | Closed  |
 | [FR17 - User Inbox](https://github.com/WSU-4110/Go-Mechanic/issues/33)  | 2  | Functional | Closed  |
 | [FR18 - Footer](https://github.com/WSU-4110/Go-Mechanic/issues/34)  | 2  | Functional | Closed  |
-| [NFR1 - Privacy Policy](https://github.com/WSU-4110/Go-Mechanic/issues/19)  | 1  | Non-Functional | Open  |
+| [NFR1 - Privacy Policy](https://github.com/WSU-4110/Go-Mechanic/issues/19)  | 1  | Non-Functional | Closed  |
 | [NFR2 - Detect Display](https://github.com/WSU-4110/Go-Mechanic/issues/20)  | 1  | Non-Functional | Open  |
 | [NFR3 - Localization](https://github.com/WSU-4110/Go-Mechanic/issues/21)  | 1  | Non-Functional | Open  |
 | [NFR4 - Usability](https://github.com/WSU-4110/Go-Mechanic/issues/22)  | 1  | Non-Functional | Open  |
 | [NFR5 - Display Content Space](https://github.com/WSU-4110/Go-Mechanic/issues/24)  | 1  | Non-Functional | Open  |
-| [BUG](https://github.com/WSU-4110/Go-Mechanic/issues/24)  | 1  | Bug | Open  |
+| [BUGS](https://github.com/WSU-4110/Go-Mechanic/wiki/Bug-Management)
