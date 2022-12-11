@@ -22,7 +22,7 @@
 | [FR10 - Reviews a mechanic](https://github.com/WSU-4110/Go-Mechanic/issues/12)  | 5  | Functional | Open  |
 | [FR11 - Google Maps](https://github.com/WSU-4110/Go-Mechanic/issues/14)  | 5  | Functional | Closed  |
 | [FR12 - Authentic Traffic](https://github.com/WSU-4110/Go-Mechanic/issues/15)  | 4  | Functional | Closed  |
-| [FR13 - Contractor Community Profiles](https://github.com/WSU-4110/Go-Mechanic/issues/17)  | 4  | Functional | Open  |
+| [FR13 - Contractor Community Profiles](https://github.com/WSU-4110/Go-Mechanic/issues/17)  | 4  | Functional | Closed  |
 | [FR14 - Customer Vehicle Profile](https://github.com/WSU-4110/Go-Mechanic/issues/18)  | 2  | Functional | Open  |
 | [FR15 - Repair Status](https://github.com/WSU-4110/Go-Mechanic/issues/16)  | 4  | Functional | Open  |
 | [FR16 - Customer Profile](https://github.com/WSU-4110/Go-Mechanic/issues/27)  | 4  | Functional | Closed  |
