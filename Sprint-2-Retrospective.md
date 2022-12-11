@@ -13,6 +13,7 @@
 
 ## What will be pushed and added to sprint 3
 
+* Email verification should be top priority
 * A functional search bar for repairs stored in firebase
 * A functional sidebar for managing account data
 * Mechanic role option for a user, and pathway to apply for role.
