@@ -1,6 +1,10 @@
-## Active Bugs
+# Overview
+
+* Closed bugs are viewable via [issues](https://github.com/WSU-4110/Go-Mechanic/issues?q=is%3Aissue+is%3Aclosed) with red 'bug' label 
+* An alternative high level collection is viewable via [features](https://github.com/WSU-4110/Go-Mechanic/wiki/Features) tab.
+
+#### Active Bugs
 > User automatically signs in after registration. - Jim Uc 12/03/2022
 > * Temp fix: Implemented force logout 
 
-> inbox timestamp not formatted correctly. - Joseph B 
-> * fix: 12/11 correctly routed date and time pipe.
+> Image not displayed correctly when calling otherUser. - Joseph B 
