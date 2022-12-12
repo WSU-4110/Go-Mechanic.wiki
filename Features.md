@@ -33,4 +33,4 @@
 | [NFR3 - Localization](https://github.com/WSU-4110/Go-Mechanic/issues/21)  | 1  | Non-Functional | Open  |
 | [NFR4 - Usability](https://github.com/WSU-4110/Go-Mechanic/issues/22)  | 1  | Non-Functional | Open  |
 | [NFR5 - Display Content Space](https://github.com/WSU-4110/Go-Mechanic/issues/24)  | 1  | Non-Functional | Open  |
-| [BUGS](https://github.com/WSU-4110/Go-Mechanic/wiki/Bug-Management)
+| [Bug.0 - Picture Not Displayed](https://github.com/WSU-4110/Go-Mechanic/issues/80)  | 1  | Bug | Closed  |
