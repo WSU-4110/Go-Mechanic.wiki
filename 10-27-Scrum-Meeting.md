@@ -9,7 +9,6 @@ Joseph, Kam, Jim, Anthony, Vlad
 * We would need a way to add a repair status and a way to locate the user.
 
 ## Weeks work
-* Reflect on Sprint 1
 * Members will work on peer review due Oct 26
 * Members will work on desired story cards for Sprint 2
 
