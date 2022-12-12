@@ -18,7 +18,7 @@
 * [Backlog-incomplete]()
 # Sprint Planning
 * [Sprint 1 Plan](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-1)
-* [Sprint 2 Plan](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-2)
+* [Sprint 2 Plan](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-2-Plan)
 * [Sprint 3 Plan](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-3)
 # Collaboration 
 * [Collaboration](https://github.com/WSU-4110/Go-Mechanic/wiki/Collaboration)
