@@ -7,7 +7,7 @@
 | ------------- | ------------- |
 | Functional  | 18  |
 | Non-Functional  | 5  |
-| Bugs  | 2  |
+| Bugs  | 3  |
 # Feature Table
 | Feature Title  | Priority | Type | Status |
 | ------------- | ------------- | ------------- | ------------- |
@@ -36,3 +36,4 @@
 | [NFR5 - Display Content Space](https://github.com/WSU-4110/Go-Mechanic/issues/24)  | 1  | Non-Functional | Open  |
 | [Bug.0 - Picture not displayed](https://github.com/WSU-4110/Go-Mechanic/issues/80)  | 1  | Bug | Closed  |
 | [Bug.1 - Time-Stamp in chat](https://github.com/WSU-4110/Go-Mechanic/issues/81)  | 1  | Bug | Closed  |
+| [Bug.2 - NavBar Orientation](https://github.com/WSU-4110/Go-Mechanic/issues/82)  | 1  | Bug | Closed  |
