@@ -1,6 +1,6 @@
 # Overview
 
-* Closed bugs are viewable via [issues](https://github.com/WSU-4110/Go-Mechanic/issues?q=is%3Aissue+is%3Aclosed) with red 'bug' label 
+* Closed bugs are viewable via our [issues](https://github.com/WSU-4110/Go-Mechanic/issues?q=is%3Aissue+is%3Aclosed) with red 'bug' label 
 * An alternative chart collection is viewable via our [features](https://github.com/WSU-4110/Go-Mechanic/wiki/Features) tab.
 
 #### Active Bugs
