@@ -1,5 +1,5 @@
 ## Planning
-### Sprint 2 planning Meeting (10/27) [Details](https://github.com/WSU-4110/Go-Mechanic/wiki/10-27-Scrum-Meeting)
+### Sprint 2 planning [duration and details](https://github.com/WSU-4110/Go-Mechanic/wiki/10-27-Scrum-Meeting) (10/27)
 
 #### Specific tasks
 * [FR18](https://github.com/WSU-4110/Go-Mechanic/issues/34) Integrate Footer - Vlad
