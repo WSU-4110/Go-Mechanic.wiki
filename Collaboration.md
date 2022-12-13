@@ -2,7 +2,7 @@
 Project insights here
 ## Delivered Requirements by Team Members
 Joseph Brooks
-* FR17. User Inbox
+* [FR17]. (https://github.com/WSU-4110/Go-Mechanic/issues/33) User Inbox
 * FR12. Authentic Traffic
 * FR6. Search Mechanic
 * ... user registration
