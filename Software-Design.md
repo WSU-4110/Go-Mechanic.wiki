@@ -4,7 +4,7 @@ Our project is a web application based on Angular and Firebase. The design patte
 The following patterns were implemented
 * Joseph Brooks implemented the Model View Controller design pattern for the chat service.
 * Anthony Quinteros implemented the Model View Controller design for the profile service.
-* Jim U
+* Jim U implemented Model View Controller design for login page component. 
 * Alex V
 * Kam N
 ## Final Project Design Pattern
