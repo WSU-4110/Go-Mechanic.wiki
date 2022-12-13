@@ -7,7 +7,7 @@
 | ------------- | ------------- |
 | Functional  | 18  |
 | Non-Functional  | 5  |
-| Bugs  | 3  |
+| Bugs  | 5  |
 # Feature Table
 | Feature Title  | Priority | Type | Status |
 | ------------- | ------------- | ------------- | ------------- |
@@ -24,7 +24,7 @@
 | [FR11 - Google Maps](https://github.com/WSU-4110/Go-Mechanic/issues/14)  | 5  | Functional | Closed  |
 | [FR12 - Authentic Traffic](https://github.com/WSU-4110/Go-Mechanic/issues/15)  | 4  | Functional | Closed  |
 | [FR13 - Contractor Community Profiles](https://github.com/WSU-4110/Go-Mechanic/issues/17)  | 4  | Functional | Closed  |
-| [FR14 - Customer Vehicle Profile](https://github.com/WSU-4110/Go-Mechanic/issues/18)  | 2  | Functional | Open  |
+| [FR14 - Customer Vehicle Profile](https://github.com/WSU-4110/Go-Mechanic/issues/18)  | 2  | Functional | Closed  |
 | [FR15 - Repair Status](https://github.com/WSU-4110/Go-Mechanic/issues/16)  | 4  | Functional | Open  |
 | [FR16 - Customer Profile](https://github.com/WSU-4110/Go-Mechanic/issues/27)  | 4  | Functional | Closed  |
 | [FR17 - User Inbox](https://github.com/WSU-4110/Go-Mechanic/issues/33)  | 2  | Functional | Closed  |
@@ -37,3 +37,6 @@
 | [Bug.0 - Picture not displayed](https://github.com/WSU-4110/Go-Mechanic/issues/80)  | 1  | Bug | Closed  |
 | [Bug.1 - Time-Stamp in chat](https://github.com/WSU-4110/Go-Mechanic/issues/81)  | 1  | Bug | Closed  |
 | [Bug.2 - NavBar Orientation](https://github.com/WSU-4110/Go-Mechanic/issues/82)  | 1  | Bug | Closed  |
+| [Bug.3 - Input fields not displayed upon registration](https://github.com/WSU-4110/Go-Mechanic/issues/83)  | 1  | Bug | Closed  |
+| [Bug.4 - Input fields not displayed upon login](https://github.com/WSU-4110/Go-Mechanic/issues/84)  | 1  | Bug | Closed  |
+| [Bug.5 - My account formatting bug](https://github.com/WSU-4110/Go-Mechanic/issues/85)  | 1  | Bug | Closed  |
