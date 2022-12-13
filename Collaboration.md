@@ -18,6 +18,7 @@ Anthony Quinteros
 Jim U
 * FR1. User Login
 * FR2. Email Verification
+* FR14. Customer Vehicle Profile
 
 Alex V
 * FR18. Footer
