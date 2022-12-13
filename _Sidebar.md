@@ -12,10 +12,6 @@
 * [Front-End](https://github.com/WSU-4110/Go-Mechanic/wiki/Front-End-Convention)
 # Bug Management
 * [Bug Management](https://github.com/WSU-4110/Go-Mechanic/wiki/Bug-Management)
-# Documentation
-* [Documentation](https://github.com/WSU-4110/Go-Mechanic/wiki/Documentation)
-# Product Backlogs
-* [Backlog-incomplete]()
 # Sprint Planning
 * [Sprint 1 Plan](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-1)
 * [Sprint 2 Plan](https://github.com/WSU-4110/Go-Mechanic/wiki/Sprint-2-Plan)
