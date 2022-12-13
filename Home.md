@@ -14,6 +14,6 @@ Members:
 
 Our Technology Stack
 * Firebase
-* Angular 9
+* Angular
 * Node.js
 * Bulma CSS
