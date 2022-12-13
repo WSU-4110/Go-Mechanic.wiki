@@ -1,15 +1,19 @@
-Go Mechanic is a mobile mechanic service app!
+## Overview
+#### Go Mechanic is a mobile mechanic web app that allows users to register, message and locate a mechanic for simple car repairs!. 
 
-Go Mechanic members:
+Members:
+> Joseph Brooks (Team lead)
 
-- Joseph Brooks
-- Anthony Quinteros
-- Alexandru Vlad
-- Jim Uc
-- Nahidul Kamran 
+> Anthony Quinteros
+
+> Alexandru Vlad
+
+> Jim Uc
+
+> Nahidul Kamran 
 
 Our Technology Stack
-- Firebase
-- Angular
-- Node.js
-- Bulma CSS
+* Firebase
+* Angular
+* Node.js
+* Bulma CSS
